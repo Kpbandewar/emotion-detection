@@ -1,0 +1,13 @@
+streamlit==1.30.0
+transformers==4.36.0
+torch==2.1.0
+torchaudio==2.1.0
+torchvision==0.16.0
+deepface==0.0.79
+opencv-python==4.8.0.76
+librosa==0.10.0
+pandas==2.1.0
+numpy==1.24.3
+matplotlib==3.7.2
+plotly==5.18.0
+streamlit-mic-recorder
